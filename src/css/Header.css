@@ -1,0 +1,13 @@
+.site-header {
+  background: #076ec9;
+  color: #fff;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}

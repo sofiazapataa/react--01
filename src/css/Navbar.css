@@ -1,0 +1,35 @@
+/* Contenedor principal */
+.navbar {   
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+/* Logo a la izquierda */
+.navbar-logo {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Links a la derecha */
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-links h2:hover {
+  opacity: 0.8; 
+}
+
